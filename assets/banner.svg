@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="205" viewBox="0 0 900 205">
+  <defs>
+    <linearGradient id="crimsonGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0d1117" />
+      <stop offset="48%" stop-color="#7f1d1d" />
+      <stop offset="100%" stop-color="#ff4655" />
+    </linearGradient>
+    <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#ffffff" fill-opacity="0.03" />
+    </pattern>
+    <clipPath id="bannerClip">
+      <rect x="0" y="0" width="900" height="205" rx="12" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#bannerClip)">
+    <rect x="0" y="0" width="900" height="205" fill="#0d1117" />
+    <path fill="url(#crimsonGrad)" d="M0,0 L900,0 L900,152 C740,210 560,122 390,165 C220,208 110,145 0,170 Z" />
+    <rect x="0" y="0" width="900" height="205" fill="url(#scanlines)" />
+    <!-- Tactical HUD accents -->
+    <line x1="28" y1="24" x2="116" y2="24" stroke="#ff4655" stroke-width="2.5" opacity="0.85" />
+    <circle cx="126" cy="24" r="3" fill="#ff4655" opacity="0.85" />
+    <line x1="784" y1="24" x2="872" y2="24" stroke="#ffffff" stroke-width="2" opacity="0.45" />
+    <text x="28" y="44" fill="#e6edf3" opacity="0.55" font-size="10" font-family="ui-monospace, 'Cascadia Mono', 'Segoe UI Mono', Menlo, Monaco, Consolas, monospace" letter-spacing="2">SYS // DARK CRIMSON EDITION</text>
+    <text x="872" y="44" text-anchor="end" fill="#ffffff" opacity="0.65" font-size="10" font-family="ui-monospace, 'Cascadia Mono', 'Segoe UI Mono', Menlo, Monaco, Consolas, monospace" letter-spacing="2">LVL 01 // ONLINE</text>
+    <!-- Main Retro Handle -->
+    <text x="450" y="100" text-anchor="middle" fill="#ffffff" font-size="46" font-weight="800" font-family="ui-monospace, 'Cascadia Mono', 'Segoe UI Mono', Menlo, Monaco, Consolas, monospace" letter-spacing="4">romanelli_gio</text>
+    <text x="450" y="134" text-anchor="middle" fill="#f8fafc" font-size="13.5" opacity="0.92" font-family="ui-monospace, 'Cascadia Mono', 'Segoe UI Mono', Menlo, Monaco, Consolas, monospace" letter-spacing="3">CURSED CODE &#8226; DEV IN TRAINING &#8226; PLAYER ONE</text>
+  </g>
+</svg>

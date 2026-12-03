@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="108" viewBox="0 0 900 108">
+  <defs>
+    <linearGradient id="footerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff4655" />
+      <stop offset="55%" stop-color="#7f1d1d" />
+      <stop offset="100%" stop-color="#0d1117" />
+    </linearGradient>
+    <clipPath id="footerClip">
+      <rect x="0" y="30" width="900" height="78" rx="10" />
+    </clipPath>
+  </defs>
+  <text x="450" y="18" text-anchor="middle" fill="#8b949e" font-size="12" font-family="ui-monospace, 'Cascadia Mono', 'Segoe UI Mono', Menlo, Monaco, Consolas, monospace" letter-spacing="1.8">&gt; PRESS START TO COLLABORATE // romanelli_gio</text>
+  <g clip-path="url(#footerClip)">
+    <path fill="url(#footerGrad)" d="M0,66 C160,33 320,90 500,54 C680,23 790,80 900,50 L900,108 L0,108 Z" />
+  </g>
+</svg>

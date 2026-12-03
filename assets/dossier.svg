@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="338" viewBox="0 0 900 338">
+  <!-- Section Header -->
+  <text x="4" y="28" font-size="16" font-weight="700" font-family="ui-monospace, 'Cascadia Mono', 'Segoe UI Mono', Menlo, Monaco, Consolas, monospace" letter-spacing="1.4">
+    <tspan fill="#ff4655">[ 01 // </tspan><tspan fill="#e6edf3">AGENT DOSSIER</tspan><tspan fill="#ff4655"> ]</tspan>
+  </text>
+  <line x1="0" y1="40" x2="900" y2="40" stroke="#30363d" stroke-width="1.2" />
+  <line x1="0" y1="40" x2="115" y2="40" stroke="#ff4655" stroke-width="2" />
+
+  <!-- Dark Tactical Card -->
+  <rect x="0" y="54" width="900" height="278" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1.2" />
+  <rect x="0" y="54" width="4" height="278" rx="2" fill="#ff4655" />
+
+  <!-- YAML Content -->
+  <g font-family="ui-monospace, 'Cascadia Mono', 'Segoe UI Mono', Menlo, Monaco, Consolas, monospace" font-size="13.5">
+    <text x="26" y="88"><tspan fill="#7ee787">player_handle</tspan><tspan fill="#e6edf3">: </tspan><tspan fill="#a5d6ff">"romanelli_gio"</tspan></text>
+    <text x="26" y="112"><tspan fill="#7ee787">class</tspan><tspan fill="#e6edf3">:         </tspan><tspan fill="#a5d6ff">"Developer in Training"</tspan></text>
+    <text x="26" y="136"><tspan fill="#7ee787">grade</tspan><tspan fill="#e6edf3">:         </tspan><tspan fill="#a5d6ff">"Special Grade Apprentice"</tspan><tspan fill="#8b949e">        # Jujutsu Kaisen</tspan></text>
+    <text x="26" y="160"><tspan fill="#7ee787">role</tspan><tspan fill="#e6edf3">:          </tspan><tspan fill="#a5d6ff">"Duelist of Logic &amp; Bugs"</tspan><tspan fill="#8b949e">         # Valorant</tspan></text>
+    <text x="26" y="184"><tspan fill="#7ee787">honor</tspan><tspan fill="#e6edf3">:         </tspan><tspan fill="#a5d6ff">"High Honor // Consistent Grind"</tspan><tspan fill="#8b949e">  # Red Dead Redemption 2</tspan></text>
+    <text x="26" y="208"><tspan fill="#7ee787">status</tspan><tspan fill="#e6edf3">:        </tspan><tspan fill="#a5d6ff">"Unraveling problems daily"</tspan><tspan fill="#8b949e">       # Tokyo Ghoul</tspan></text>
+
+    <text x="26" y="240"><tspan fill="#7ee787">currently_learning</tspan><tspan fill="#e6edf3">:</tspan></text>
+    <text x="42" y="262"><tspan fill="#ff4655">-</tspan><tspan fill="#a5d6ff"> "Back-end &amp; Lógica (Python, Java, C#, Node.js)"</tspan></text>
+    <text x="42" y="284"><tspan fill="#ff4655">-</tspan><tspan fill="#a5d6ff"> "Banco de Dados Relacional (MySQL) &amp; Git / GitHub"</tspan></text>
+
+    <text x="26" y="314"><tspan fill="#7ee787">current_quest</tspan><tspan fill="#e6edf3">: </tspan><tspan fill="#d4a373">"Construir projetos reais e evoluir um commit por dia."</tspan></text>
+  </g>
+</svg>
